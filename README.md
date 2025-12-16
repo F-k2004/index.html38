@@ -14,7 +14,7 @@
 
   .hud{
     position:absolute;
-    right:16px;
+    ight:16px;
     top:16px;
     width:220px;
     padding:14px;
